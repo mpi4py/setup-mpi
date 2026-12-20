@@ -61,8 +61,6 @@ jobs:
           - ubuntu-24.04-riscv
           - macos-26
           - macos-15
-          - macos-26-intel
-          - macos-15-intel
           - windows-2025
           - windows-2022
         exclude:
@@ -95,14 +93,6 @@ jobs:
           - os: macos-15
             mpi: intelmpi
           - os: macos-15
-            mpi: msmpi
-          - os: macos-26-intel
-            mpi: intelmpi
-          - os: macos-26-intel
-            mpi: msmpi
-          - os: macos-15-intel
-            mpi: intelmpi
-          - os: macos-15-intel
             mpi: msmpi
           - os: windows-2025
             mpi: mpich
