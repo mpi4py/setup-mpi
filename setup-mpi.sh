@@ -31,8 +31,10 @@ hotfix-apt-ubuntu-noble-mpich() {
     echo "Hotfix broken MPICH package in Ubuntu 24.04 LTS"
     echo "https://bugs.launchpad.net/ubuntu/+source/mpich/+bug/2072338"
     case "$(arch)" in
-        aarch64) arch=arm64 repo=https://ports.ubuntu.com/ubuntu-ports;;
-        x86_64)  arch=amd64 repo=https://archive.ubuntu.com/ubuntu;;
+        x86_64)  arch=amd64   repo=https://archive.ubuntu.com/ubuntu;;
+        aarch64) arch=arm64   repo=https://ports.ubuntu.com/ubuntu-ports;;
+        riscv64) arch=riscv64 repo=https://ports.ubuntu.com/ubuntu-ports;;
+        *) echo "Unsupported architecture: $(arch)" && exit 1;;
     esac
     libucx0=libucx0_1.18.1+ds-2_$arch.deb
     libmpich12=libmpich12_4.2.1-5_$arch.deb
