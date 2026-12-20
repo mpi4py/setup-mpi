@@ -58,6 +58,7 @@ jobs:
           - ubuntu-26.04-arm
           - ubuntu-24.04-arm
           - ubuntu-22.04-arm
+          - ubuntu-24.04-riscv
           - macos-26
           - macos-15
           - macos-26-intel
@@ -82,6 +83,10 @@ jobs:
           - os: ubuntu-24.04-arm
             mpi: msmpi
           - os: ubuntu-22.04-arm
+            mpi: msmpi
+          - os: ubuntu-24.04-riscv
+            mpi: intelmpi
+          - os: ubuntu-24.04-riscv
             mpi: msmpi
           - os: macos-26
             mpi: intelmpi
